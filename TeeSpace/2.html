@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TeeSpace – Enjoy Your Vacations in the Best T-Shirts</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Our Stylesheet -->
+  <link rel="stylesheet" href="2.css" />
+</head>
+<body>
+
+<!-- ================================================================
+     ANNOUNCEMENT BAR
+     ================================================================ -->
+<div class="ann-bar" id="annBar">
+  <div class="container position-relative">
+    🎉 FREE SHIPPING ON ALL U.S. ORDERS OVER $50 &nbsp;|&nbsp;
+    <a href="#">USE CODE: TEESPACE10</a>
+    <button class="ann-close" onclick="document.getElementById('annBar').remove()">
+      <i class="fa fa-times"></i>
+    </button>
+  </div>
+</div>
+
+<!-- ================================================================
+     NAVBAR
+     ================================================================ -->
+<nav class="main-nav">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Brand -->
+      <a href="#" class="brand">
+        <div class="brand-icon"><i class="fa fa-shirt"></i></div>
+        <div class="brand-name">Tee<span>Space</span></div>
+      </a>
+
+      <!-- Links -->
+      <ul class="nav-links d-none d-lg-flex">
+        <li><a href="#" class="n-link active">Teespace <i class="fa fa-chevron-down"></i></a></li>
+        <li><a href="#" class="n-link">Shop <i class="fa fa-chevron-down"></i></a></li>
+        <li><a href="#" class="n-link">Blog <i class="fa fa-chevron-down"></i></a></li>
+        <li><a href="#" class="n-link">Pages <i class="fa fa-chevron-down"></i></a></li>
+      </ul>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button class="nav-icon-btn d-none d-md-flex"><i class="fa fa-search"></i></button>
+        <button class="nav-icon-btn d-none d-sm-flex"><i class="fa fa-user"></i></button>
+        <button class="nav-icon-btn">
+          <i class="fa fa-heart"></i>
+          <span class="dot"></span>
+        </button>
+        <button class="cart-pill">
+          <i class="fa fa-bag-shopping"></i> Cart (0)
+        </button>
+        <button class="hamburger d-flex d-lg-none" id="hambBtn" aria-label="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div><!-- /nav-inner -->
+  </div>
+</nav>
+
+<!-- ================================================================
+     HERO
+     ================================================================ -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Copy -->
+      <div class="col-lg-6 col-md-7 hero-content">
+        <div class="hero-badge">
+          <strong>4.9 / 5.0</strong>
+          <span class="stars">
+            <i class="fa fa-star"></i><i class="fa fa-star"></i>
+            <i class="fa fa-star"></i><i class="fa fa-star"></i>
+            <i class="fa fa-star-half-alt"></i>
+          </span>
+        </div>
+
+        <h1 class="hero-title">
+          Enjoy your vacations<br>
+          in the best <span class="hl">T-shirts</span>
+        </h1>
+
+        <p class="hero-desc">
+          What is even, we do it right &amp; full administrative printing background.
+          Surround yourself in comfortable &amp; suitable tee passion.
+        </p>
+
+        <ul class="check-list">
+          <li><i class="fa fa-circle-check"></i> Top quality prints using the latest technology</li>
+          <li><i class="fa fa-circle-check"></i> Mix and match colors, sizes, and designs</li>
+        </ul>
+
+        <div class="hero-btns">
+          <button class="btn-green"><i class="fa fa-store"></i> Get Started Today</button>
+          <button class="btn-outline-green"><i class="fa fa-circle-play"></i> How We Work</button>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="col-lg-6 col-md-5 hero-img-col mt-4 mt-md-0">
+        <div class="hero-img-wrap">
+          <img
+            src="./img/image.png"
+            alt="Two models wearing TeeSpace t-shirts"
+            loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     CATEGORIES
+     ================================================================ -->
+<section class="categories-sec">
+  <div class="container">
+    <div class="section-head">
+      <h2>T-shirt Printing for Everyone</h2>
+      <p>What's more, we do it right</p>
+    </div>
+
+    <div class="row justify-content-center text-center g-3">
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="cat-item">
+          <div class="cat-img">
+            <img src="./img/image (1).png" alt="T-shirt" />
+          </div>
+          <div class="cat-name">T-shirt</div>
+          <div class="cat-count">24 Products</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="cat-item">
+          <div class="cat-img">
+            <img src="./img/image (2).png" alt="Long-sleeves" />
+          </div>
+          <div class="cat-name">Long-sleeves</div>
+          <div class="cat-count">18 Products</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="cat-item">
+          <div class="cat-img">
+            <img src="./img/image (3).png" alt="Sweaters" />
+          </div>
+          <div class="cat-name">Sweaters</div>
+          <div class="cat-count">12 Products</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="cat-item">
+          <div class="cat-img">
+            <img src="./img/image (4).png" alt="Hoodies" />
+          </div>
+          <div class="cat-name">Hoodies</div>
+          <div class="cat-count">20 Products</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="cat-item">
+          <div class="cat-img">
+            <img src="./img/image (5).png" alt="Tanktop" />
+          </div>
+          <div class="cat-name">Tanktop</div>
+          <div class="cat-count">9 Products</div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ================================================================
+     COLLECTION BANNERS
+     ================================================================ -->
+<section class="banners-sec">
+  <div class="container">
+    <div class="row g-3">
+
+      <!-- Men's -->
+      <div class="col-12 col-md-4">
+        <div class="banner-card">
+          <img src="./img/image (6).png" alt="Men's Collection" />
+          <div class="banner-overlay"></div>
+          <div class="banner-content">
+            <span class="banner-label">New Arrivals</span>
+            <h3>Men's<br>Collection</h3>
+            <button class="banner-btn"><i class="fa fa-arrow-right"></i> Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kids' -->
+      <div class="col-12 col-md-4">
+        <div class="banner-card">
+          <img src="./img/image (7).png" alt="Kids' Collection" />
+          <div class="banner-overlay"></div>
+          <div class="banner-content">
+            <span class="banner-label orange">Featured</span>
+            <h3>Kids'<br>Collection</h3>
+            <button class="banner-btn"><i class="fa fa-arrow-right"></i> Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Women's -->
+      <div class="col-12 col-md-4">
+        <div class="banner-card">
+          <img src="./img/image (8).png" alt="Women's Collection" />
+          <div class="banner-overlay"></div>
+          <div class="banner-content">
+            <span class="banner-label purple">Trending</span>
+            <h3>Women's<br>Collection</h3>
+            <button class="banner-btn"><i class="fa fa-arrow-right"></i> Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FEATURED PRODUCTS
+     ================================================================ -->
+<section class="products-sec">
+  <div class="container">
+    <div class="section-head">
+      <h2>Featured products</h2>
+      <p>What's more, we do it right</p>
+    </div>
+
+    <div class="row">
+
+      <!-- 1 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge sale">Sale</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (9).png" alt="Zone Sweatshirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <span>(14)</span>
+            </div>
+            <div class="p-name">Zone Sweatshirt</div>
+            <div class="p-price">
+              <span class="p-old">$24.95</span>
+              <span class="p-new">$19.45</span>
+            </div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge top">Top</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (10).png" alt="Zoo Men's T-Shirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="far fa-star"></i>
+              <span>(9)</span>
+            </div>
+            <div class="p-name">Zoo Men's T-Shirt</div>
+            <div class="p-price">
+              <span class="p-old">$24.95</span>
+              <span class="p-new">$19.45</span>
+            </div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (11).png" alt="Toddler T-Shirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <span>(22)</span>
+            </div>
+            <div class="p-name">Toddler T-Shirt</div>
+            <div class="p-price"><span class="p-new">$26.00</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge new">New</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (12).png" alt="Fine Jersey Tee" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i>
+              <span>(7)</span>
+            </div>
+            <div class="p-name">Fine Jersey Tee</div>
+            <div class="p-price"><span class="p-new">$24.00</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (13).png" alt="Kids Hoodie" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="far fa-star"></i>
+              <span>(5)</span>
+            </div>
+            <div class="p-name">Kids Hoodie</div>
+            <div class="p-price">
+              <span class="p-old">$37.00</span>
+              <span class="p-new">$32.00</span>
+            </div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge sale">Sale</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (14).png" alt="Youth Short Sleeve Tee" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <span>(18)</span>
+            </div>
+            <div class="p-name">Youth Short Sleeve Tee</div>
+            <div class="p-price">
+              <span class="p-old">$26.00</span>
+              <span class="p-new">$17.00</span>
+            </div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (15).png" alt="Midnight Cotton Tee" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i>
+              <span>(11)</span>
+            </div>
+            <div class="p-name">Midnight Cotton Tee</div>
+            <div class="p-price">
+              <span class="p-old">$26.00</span>
+              <span class="p-new">$18.00</span>
+            </div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge new">New</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (16).png" alt="Hooded Sweatshirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="far fa-star"></i>
+              <span>(3)</span>
+            </div>
+            <div class="p-name">Hooded Sweatshirt</div>
+            <div class="p-price"><span class="p-new">$26.00</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+
+    <div class="text-center mt-2">
+      <button class="btn-outline-green"><i class="fa fa-th-large"></i> View All Products</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     EXTRA SALE 30 % OFF
+     ================================================================ -->
+<section class="sale-sec">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+
+      <!-- Copy -->
+      <div class="col-lg-6 col-md-7">
+        <div class="sale-eyebrow"><i class="fa fa-tag"></i> LIMITED OFFER</div>
+        <h2 class="sale-title">Extra Sale <span class="off">30% off</span></h2>
+        <p class="sale-desc">
+          Participate and win with every tee.<br>
+          Performance is the word in this design.
+        </p>
+
+        <!-- Countdown -->
+        <div class="countdown">
+          <div class="cd-box">
+            <div class="cd-num" id="cdH">08</div>
+            <div class="cd-lbl">Hours</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num" id="cdM">45</div>
+            <div class="cd-lbl">Mins</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num" id="cdS">32</div>
+            <div class="cd-lbl">Secs</div>
+          </div>
+          <div class="cd-box">
+            <div class="cd-num">00</div>
+            <div class="cd-lbl">Ms</div>
+          </div>
+        </div>
+
+        <button class="btn-green"><i class="fa fa-bolt"></i> Hurry, Get It Now</button>
+      </div>
+
+      <!-- Image -->
+      <div class="col-lg-6 col-md-5 sale-img-col">
+        <img
+          src="./img/image (17).png"
+          alt="Sale model"
+          class="sale-model-img"
+        />
+         <!-- Image -->
+      <div class="col-lg-6 col-md-5 sale-img-col">
+        <img
+          src="./img/image (18).png"
+          alt="Sale model"
+          class="sale-model-img"
+        />
+        <div class="sale-circle">
+          <small>Save</small>
+          <strong>30%</strong>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     MARQUEE STRIP
+     ================================================================ -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span class="m-item">Easy to Create &amp; Customize <span class="star">★</span></span>
+    <span class="m-item">Design Your Own T-shirt <span class="star">★</span></span>
+    <span class="m-item">Premium Quality Prints <span class="star">★</span></span>
+    <span class="m-item">Fast Worldwide Shipping <span class="star">★</span></span>
+    <span class="m-item">Easy to Create &amp; Customize <span class="star">★</span></span>
+    <span class="m-item">Design Your Own T-shirt <span class="star">★</span></span>
+    <span class="m-item">Premium Quality Prints <span class="star">★</span></span>
+    <span class="m-item">Fast Worldwide Shipping <span class="star">★</span></span>
+  </div>
+</div>
+
+<!-- ================================================================
+     PROMO CARDS
+     ================================================================ -->
+<section class="promo-sec">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Lavender card -->
+      <div class="col-12 col-md-4">
+        <div class="promo-card pc-lavender">
+          <img
+            src="./img/image (19).png"
+            alt="Create style"
+            class="pc-img"
+          />
+          <div>
+            <div class="pc-title" style="color:var(--dark);">Create your<br>unique style</div>
+            <div class="pc-sub" style="color:var(--gray);">Bring your creative ideas to life.</div>
+          </div>
+          <button class="pc-link-dark" style="color:var(--purple);background:rgba(139,92,246,.12);">
+            <i class="fa fa-paint-brush"></i> Explore More
+          </button>
+        </div>
+      </div>
+
+      <!-- Pink card -->
+      <div class="col-12 col-md-4">
+        <div class="promo-card pc-pink">
+          <img
+            src="./img/image (20).png"
+            alt="Print your way"
+            class="pc-img"
+          />
+          <div>
+            <div class="pc-title" style="color:var(--dark);">Print<br>your way</div>
+            <div class="pc-sub" style="color:var(--gray);">Professional printing, delivered fast.</div>
+          </div>
+          <button class="pc-link-pink"><i class="fa fa-print"></i> Start Now</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     EXPLORE DESIGNS
+     ================================================================ -->
+<section class="explore-sec">
+  <div class="container">
+    <div class="section-head">
+      <h2>Explore designs picked for you</h2>
+      <p>What's more, we do it right</p>
+    </div>
+
+    <div class="row">
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge sale">Sale</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (21).png" alt="Zone Sweatshirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><span>(14)</span></div>
+            <div class="p-name">Zone Sweatshirt</div>
+            <div class="p-price"><span class="p-old">$24.95</span><span class="p-new">$19.45</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge top">Top</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (21).png" alt="Zoo Men's T-Shirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i><span>(9)</span></div>
+            <div class="p-name">Zoo Men's T-Shirt</div>
+            <div class="p-price"><span class="p-old">$24.95</span><span class="p-new">$19.45</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (22).png" alt="Toddler T-Shirt" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><span>(22)</span></div>
+            <div class="p-name">Toddler T-Shirt</div>
+            <div class="p-price"><span class="p-new">$26.00</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="product-card">
+          <span class="p-badge new">New</span>
+          <button class="p-wishlist" title="Wishlist"><i class="far fa-heart"></i></button>
+          <div class="p-img">
+            <img src="./img/image (23).png" alt="Fine Jersey Tee" />
+          </div>
+          <div class="p-info">
+            <div class="p-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i><span>(7)</span></div>
+            <div class="p-name">Fine Jersey Tee</div>
+            <div class="p-price"><span class="p-new">$24.00</span></div>
+            <button class="p-add"><i class="fa fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     TESTIMONIAL
+     ================================================================ -->
+<section class="testi-sec">
+  <div class="container">
+    <div class="testi-avatar">
+      <img src="./img/image (24).png" alt="Mary" />
+    </div>
+    <blockquote class="testi-quote">
+      For all your printing prerequisites. Offer to make and print their pamphlets,
+      business cards, solicitations, and occasion programs.
+      More than ink… Solutions.
+    </blockquote>
+    <div class="testi-name">Mary</div>
+    <div class="testi-role">Verified Customer</div>
+    <div class="testi-stars">
+      <i class="fa fa-star"></i><i class="fa fa-star"></i>
+      <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     TRUST / FEATURES
+     ================================================================ -->
+<section class="features-sec">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-6 col-md-3">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="fa fa-globe"></i></div>
+          <div class="feat-title">Worldwide Shipping</div>
+          <div class="feat-desc">Fast delivery to every corner of the globe</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="fa fa-rotate-left"></i></div>
+          <div class="feat-title">Returns</div>
+          <div class="feat-desc">Easy 30-day hassle-free return policy</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="fa fa-headset"></i></div>
+          <div class="feat-title">Online Support</div>
+          <div class="feat-desc">24/7 dedicated customer support team</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="fa fa-credit-card"></i></div>
+          <div class="feat-title">Flexible Payment</div>
+          <div class="feat-desc">Multiple secure payment options available</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     BLOG
+     ================================================================ -->
+<section class="blog-sec">
+  <div class="container">
+    <div class="row align-items-center g-4">
+
+      <!-- Sidebar copy -->
+      <div class="col-md-5 col-lg-4">
+        <div class="blog-side-title">Articles daily<br>updated</div>
+        <div class="blog-side-desc">
+          Get inspiration, updates, tips &amp; other awesome deals
+          from our creative content creators.
+        </div>
+        <button class="btn-green"><i class="fa fa-book-open"></i> Read More Articles</button>
+      </div>
+
+      <!-- Blog cards -->
+      <div class="col-md-7 col-lg-8">
+        <div class="row g-3">
+
+          <div class="col-12 col-sm-6">
+            <div class="blog-card">
+              <div class="blog-img">
+                <img src="./img/image (25).png" alt="Blog 1" />
+              </div>
+              <div class="blog-body">
+                <div class="blog-cat">Style Guide</div>
+                <div class="blog-title">Make yourself happy with our T-shirt customer designer</div>
+                <div class="blog-date"><i class="fa fa-calendar-days"></i> October 2023</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6">
+            <div class="blog-card">
+              <div class="blog-img">
+                <img src="./img/image (26).png" alt="Blog 2" />
+              </div>
+              <div class="blog-body">
+                <div class="blog-cat">Tips &amp; Tricks</div>
+                <div class="blog-title">Do you ready to make it awesome with us?</div>
+                <div class="blog-date"><i class="fa fa-calendar-days"></i> September 2023</div>
+              </div>
+            </div>
+          </div>
+
+          
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     BOTTOM CTA
+     ================================================================ -->
+<section class="cta-sec">
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="cta-products">
+      <img src="./img/28.png" alt="Product 1" class="cta-prod-img" />
+     
+    <h2 class="cta-title">Enjoy your vacations<br>in the best T-shirts</h2>
+    <p class="cta-desc">Start designing your perfect tee today — quality guaranteed</p>
+    <div class="cta-btns">
+      <button class="btn-white"><i class="fa fa-store"></i> Shop Now</button>
+      <button class="btn-outline-white"><i class="fa fa-envelope"></i> Contact Us</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer class="main-footer">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Brand col -->
+      <div class="col-12 col-md-4 col-lg-3">
+        <div class="foot-brand">
+          <div class="f-icon"><i class="fa fa-shirt"></i></div>
+          TeeSpace
+        </div>
+        <p class="foot-desc">
+          Premium T-shirt printing with cutting-edge technology.
+          Your style, your way — delivered to your door.
+        </p>
+        <div class="foot-contact"><i class="fa fa-phone"></i> +1 (714) 234-5194</div>
+        <div class="foot-contact"><i class="fa fa-envelope"></i> hello@teespace.com</div>
+        <div class="foot-social">
+          <div class="s-icon"><i class="fab fa-facebook-f"></i></div>
+          <div class="s-icon"><i class="fab fa-twitter"></i></div>
+          <div class="s-icon"><i class="fab fa-instagram"></i></div>
+          <div class="s-icon"><i class="fab fa-pinterest-p"></i></div>
+        </div>
+      </div>
+
+      <!-- Information -->
+      <div class="col-6 col-md-2">
+        <div class="foot-heading">Information</div>
+        <ul class="foot-links">
+          <li><a href="#"><i class="fa fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Our Story</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Careers</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Press</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-6 col-md-2">
+        <div class="foot-heading">Services</div>
+        <ul class="foot-links">
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Custom Print</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Bulk Orders</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Design Tool</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Corporate</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Affiliate</a></li>
+        </ul>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="col-6 col-md-2">
+        <div class="foot-heading">Useful Links</div>
+        <ul class="foot-links">
+          <li><a href="#"><i class="fa fa-chevron-right"></i> FAQ</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Shipping Info</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Returns</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Privacy Policy</a></li>
+          <li><a href="#"><i class="fa fa-chevron-right"></i> Terms</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-12 col-md-4 col-lg-3">
+        <div class="foot-heading">Newsletter</div>
+        <div class="foot-newsletter">
+          <p>Subscribe to get special offers, free giveaways, and exclusive deals delivered to your inbox.</p>
+          <div class="nl-form">
+            <input class="nl-input" type="email" placeholder="Your email address" />
+            <button class="nl-btn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+
+    <!-- Footer Bottom -->
+    <div class="foot-bottom">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div class="foot-copy">© 2024 TeeSpace. All rights reserved.</div>
+        <div class="pay-icons">
+          <img src="./img/pay.png" alt="Payment Methods">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+/* ---- Countdown Timer ---- */
+(function () {
+  let h = 8, m = 45, s = 32;
+  const cdH = document.getElementById('cdH');
+  const cdM = document.getElementById('cdM');
+  const cdS = document.getElementById('cdS');
+  function pad(n) { return String(n).padStart(2, '0'); }
+  setInterval(function () {
+    s--;
+    if (s < 0) { s = 59; m--; }
+    if (m < 0) { m = 59; h--; }
+    if (h < 0) { h = 8; m = 59; s = 59; }
+    cdH.textContent = pad(h);
+    cdM.textContent = pad(m);
+    cdS.textContent = pad(s);
+  }, 1000);
+})();
+
+/* ---- Wishlist Toggle ---- */
+document.querySelectorAll('.p-wishlist').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    const icon = this.querySelector('i');
+    const isActive = this.classList.toggle('active');
+    icon.className = isActive ? 'fa fa-heart' : 'far fa-heart';
+  });
+});
+
+/* ---- Mobile Nav Toggle ---- */
+const hambBtn = document.getElementById('hambBtn');
+if (hambBtn) {
+  hambBtn.addEventListener('click', function () {
+    this.classList.toggle('open');
+  });
+}
+</script>
+
+</body>
+</html>
